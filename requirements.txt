@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+python-docx
+reportlab
+pydantic
+python-dotenv
+pdfkit
